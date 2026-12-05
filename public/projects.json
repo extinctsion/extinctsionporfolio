@@ -1,5 +1,13 @@
 [
   {
+    "title": "needcode",
+    "description": "An open-source community for system design and DSA articles, with learning tracks and featured community submissions.",
+    "image": "/needcode.png",
+    "tags": ["Next.js", "Netlify", "Typescript"],
+    "demoUrl": "https://needcode.in",
+    "githubUrl": "https://github.com/extinctsion/needcodein"
+  },
+  {
     "title": "Productive AI",
     "description": "Open source products comparer based on features and user inputs.",
     "image": "/productiveAI.png",
